@@ -28,5 +28,3 @@ No. Protege credenciales almacenadas, pero la contraseña sigue siendo un único
 - Microsoft FixedTimeEquals: https://learn.microsoft.com/dotnet/api/system.security.cryptography.cryptographicoperations.fixedtimeequals
 - OWASP MFA Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html
 
-## Entrega
-PDF 25001787.pdf con portada (Elmer Leonel De La Cruz Fuentes, Ing. Randy Fernando Juárez Najarro), evidencias reales, descripciones, justificación, respuesta 2FA y referencias. No se incluyen capturas simuladas. Compilación y ejecución pendientes de comprobar en Windows.
